@@ -1,0 +1,4 @@
+# Used instead of upstream .dockerignore (which drops .git) for mayhem/Dockerfile.
+**/__pycache__/
+mayhem/out/
+bazel-*

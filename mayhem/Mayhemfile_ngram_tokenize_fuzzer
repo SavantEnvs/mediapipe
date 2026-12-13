@@ -1,0 +1,9 @@
+project: savantenvs/mediapipe
+target: ngram_tokenize_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ngram_tokenize_fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/ngram_tokenize_fuzzer
+    libfuzzer: true
+    timeout: 5

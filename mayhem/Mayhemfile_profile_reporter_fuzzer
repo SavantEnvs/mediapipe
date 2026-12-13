@@ -1,0 +1,9 @@
+project: savantenvs/mediapipe
+target: profile_reporter_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/profile_reporter_fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/profile_reporter_fuzzer
+    libfuzzer: true
+    timeout: 5

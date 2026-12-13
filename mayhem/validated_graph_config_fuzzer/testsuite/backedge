@@ -1,0 +1,7 @@
+input_stream: "VIDEO:in"
+input_side_packet: "SIDE:s"
+max_queue_size: 2
+executor { name: "ex" type: "ThreadPoolExecutor" }
+node { calculator: "PassThroughCalculator" input_stream: "VIDEO:in" output_stream: "VIDEO:a" executor: "ex" input_stream_handler { input_stream_handler: "ImmediateInputStreamHandler" } }
+node { calculator: "PassThroughCalculator" input_stream: "VIDEO:a" input_stream: "BACK:b" output_stream: "VIDEO:b" input_stream_info { tag_index: "BACK" back_edge: true } }
+output_stream: "VIDEO:b"
