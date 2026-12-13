@@ -1,0 +1,9 @@
+project: savantenvs/mediapipe
+target: template_parser_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/template_parser_fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/template_parser_fuzzer
+    libfuzzer: true
+    timeout: 5

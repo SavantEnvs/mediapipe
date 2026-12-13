@@ -1,0 +1,9 @@
+project: savantenvs/mediapipe
+target: validated_graph_config_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/validated_graph_config_fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/validated_graph_config_fuzzer
+    libfuzzer: true
+    timeout: 5

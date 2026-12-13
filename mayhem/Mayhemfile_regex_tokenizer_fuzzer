@@ -1,0 +1,9 @@
+project: savantenvs/mediapipe
+target: regex_tokenizer_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/regex_tokenizer_fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/regex_tokenizer_fuzzer
+    libfuzzer: true
+    timeout: 5
